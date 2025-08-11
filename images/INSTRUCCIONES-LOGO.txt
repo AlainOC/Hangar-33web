@@ -1,0 +1,36 @@
+🎨 INSTRUCCIONES PARA AGREGAR EL LOGO REAL DE HANGAR +33
+
+📸 PASOS PARA INTEGRAR EL LOGO:
+
+1. PREPARA LA IMAGEN:
+   - Formato: JPG o PNG (ambos funcionan)
+   - Tamaño recomendado: 400x400px o mayor
+   - Calidad: Alta resolución (300 DPI o más)
+   - Nombre del archivo: logo-hangar33.jpg
+
+2. COLOCA LA IMAGEN:
+   - Guarda el archivo como "logo-hangar33.jpg"
+   - Colócalo en la carpeta "images/"
+   - El código ya está configurado para JPG
+
+3. VERIFICA QUE FUNCIONE:
+   - Abre index.html en tu navegador
+   - El logo aparecerá en:
+     * Header (navegación superior)
+     * Sección principal (hero)
+   - Debería verse con animaciones y efectos hover
+
+4. AJUSTES SI ES NECESARIO:
+   - Si el logo se ve muy grande/pequeño, ajusta el CSS
+   - Si necesitas cambiar el tamaño, modifica las clases:
+     * .logo-image (logo principal)
+     * .logo-image-header (logo del header)
+
+✨ CARACTERÍSTICAS DEL LOGO INTEGRADO:
+- Animación flotante suave
+- Efecto hover con escala
+- Sombras elegantes
+- Responsivo en todos los dispositivos
+- Transiciones suaves
+
+🚀 ¡Una vez que agregues el logo real, tu página se verá mucho más profesional! 

@@ -1,0 +1,72 @@
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Archivos de editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de respaldo
+*.bak
+*.backup
+*.old
+
+# Archivos de configuración local
+.env
+.env.local
+.env.production
+
+# Archivos de dependencias (si agregas alguna en el futuro)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos de build (si usas algún preprocesador)
+dist/
+build/
+*.min.css
+*.min.js
+
+# Archivos de servidor local
+.serve/
+.server/
+
+# Archivos de caché del navegador
+.cache/
+
+# Archivos de configuración personal
+config.local.js
+settings.local.json
+
+# Archivos de prueba (si agregas tests en el futuro)
+test/
+tests/
+*.test.js
+*.spec.js
+
+# Archivos de documentación temporal
+docs/temp/
+*.draft.md
+
+# Archivos de imágenes temporales o de trabajo
+images/temp/
+images/work/
+*.psd
+*.ai
+*.sketch
+
+# Archivos de compresión
+*.zip
+*.rar
+*.7z
+*.tar.gz 
